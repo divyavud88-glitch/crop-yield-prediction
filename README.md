@@ -3,7 +3,7 @@
 Predicts crop yield (tons/ha) using soil, weather, and farming features.
 
 ## Dataset
-- Source: [Kaggle link if any]
+- Source: [https://www.kaggle.com/datasets/miadul/smart-crop-recommendation-dataset]
 - 10,000 rows, features like NPK, Rainfall, Soil_Type.
 
 ## Key Results
